@@ -217,16 +217,17 @@ export const offers = [
   },
 ]
 
-export const gallery = [
-  { src: '/images/hero.jpg', alt: 'Vista general de la quinta' },
-  { src: '/images/piscina.jpg', alt: 'Piscina y jardín' },
-  { src: '/images/quincho-principal.jpg', alt: 'Quincho principal' },
-  { src: '/images/arroyo.jpg', alt: 'Arroyo' },
-  { src: '/images/salon.jpg', alt: 'Salón de eventos' },
-  { src: '/images/casa-principal.jpg', alt: 'Casa principal' },
-  { src: '/images/caballeriza.jpg', alt: 'Caballeriza' },
+// La galería reúne todas las fotos: la portada, una por cada espacio y las extras.
+// Para sumar más fotos, agréguelas a `extraPhotos`.
+const extraPhotos = [
   { src: '/images/laguna.jpg', alt: 'Laguna' },
 ]
+
+export const gallery = [
+  { src: hero.image, alt: 'Vista general de la quinta' },
+  ...spaces.map((s) => ({ src: s.image, alt: s.title })),
+  ...extraPhotos,
+].filter((photo, i, all) => all.findIndex((p) => p.src === photo.src) === i)
 
 export const disclaimer =
   'Presentación informativa. Las superficies, medidas, servicios, títulos y condiciones deberán verificarse antes de la operación. La superficie de 8.800 m² es una estimación (11 lotes de 20 × 40 m).'

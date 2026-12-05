@@ -1,53 +1,51 @@
-import { useState } from 'react'
 import { categories, spaces } from '../data/property.js'
-import Photo from './Photo.jsx'
 
 export default function Spaces() {
-  const [active, setActive] = useState('todos')
-  const list = active === 'todos' ? spaces : spaces.filter((s) => s.category === active)
+  const groups = categories
+    .filter((c) => c.id !== 'todos')
+    .map((c) => ({ ...c, items: spaces.filter((s) => s.category === c.id) }))
+    .filter((g) => g.items.length > 0)
+
+  let n = 0
 
   return (
     <section id="espacios" className="section section--cream">
       <div className="container">
-        <div className="section__head">
-          <span className="eyebrow">Recorrido</span>
-          <h2>Espacios e instalaciones</h2>
-          <p className="lead">Doce sectores pensados para recrearse, recibir invitados y vivir el campo.</p>
+        <div className="section__head section__head--split">
+          <div>
+            <span className="eyebrow">Recorrido</span>
+            <h2>Espacios e instalaciones</h2>
+          </div>
+          <p className="lead">
+            Doce sectores pensados para recrearse, recibir invitados y vivir el campo.{' '}
+            <a href="#galeria" className="link">Ver fotos en la galería →</a>
+          </p>
         </div>
 
-        <div className="filters" role="tablist" aria-label="Filtrar espacios">
-          {categories.map((c) => (
-            <button
-              key={c.id}
-              role="tab"
-              aria-selected={active === c.id}
-              className={`filter ${active === c.id ? 'is-active' : ''}`}
-              onClick={() => setActive(c.id)}
-            >
-              {c.label}
-            </button>
-          ))}
-        </div>
-
-        <div className="spaces">
-          {list.map((s) => (
-            <article key={s.id} className="space-card">
-              <div className="space-card__media">
-                <Photo src={s.image} alt={s.title} />
-                <span className="space-card__cat">
-                  {categories.find((c) => c.id === s.category)?.label}
-                </span>
-              </div>
-              <div className="space-card__body">
-                <h3>{s.title}</h3>
-                <p>{s.description}</p>
-                <ul className="chips">
-                  {s.specs.map((sp) => (
-                    <li key={sp}>{sp}</li>
-                  ))}
-                </ul>
-              </div>
-            </article>
+        <div className="space-groups">
+          {groups.map((g) => (
+            <div key={g.id} className="space-group">
+              <h3 className="space-group__title">{g.label}</h3>
+              <ul className="space-list">
+                {g.items.map((s) => {
+                  n += 1
+                  return (
+                    <li key={s.id} className="space-item">
+                      <span className="space-item__num">{String(n).padStart(2, '0')}</span>
+                      <div>
+                        <h4>{s.title}</h4>
+                        <p>{s.description}</p>
+                        <ul className="chips">
+                          {s.specs.map((sp) => (
+                            <li key={sp}>{sp}</li>
+                          ))}
+                        </ul>
+                      </div>
+                    </li>
+                  )
+                })}
+              </ul>
+            </div>
           ))}
         </div>
       </div>
