@@ -1,6 +1,6 @@
 # Quinta Doña Paty – Sitio web
 
-Landing page en React + Vite para la venta y el alquiler de la quinta.
+Landing page en React + Vite para el alquiler de la quinta (eventos, días de campo y estadías).
 
 ## Uso
 
@@ -13,7 +13,7 @@ npm run preview  # prueba local del build
 
 ## Editar contenido
 
-- **Textos, datos y contacto:** `src/data/property.js` (WhatsApp, ubicación, espacios, modalidades, galería).
+- **Textos, datos y contacto:** `src/data/property.js` (WhatsApp, ubicación, espacios, opciones de alquiler, galería).
 - **Imágenes:** copiar en `public/images/` con los nombres listados en `public/images/LEEME.txt`.
   Mientras falte una foto, el sitio muestra un recuadro de reemplazo con el nombre esperado.
 - **Colores y tipografías:** variables al inicio de `src/index.css`.

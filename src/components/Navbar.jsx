@@ -6,7 +6,7 @@ const links = [
   { href: '#la-quinta', label: 'La quinta' },
   { href: '#espacios', label: 'Espacios' },
   { href: '#galeria', label: 'Galería' },
-  { href: '#modalidades', label: 'Venta y alquiler' },
+  { href: '#alquiler', label: 'Alquiler' },
   { href: '#ubicacion', label: 'Ubicación' },
 ]
 
@@ -36,7 +36,7 @@ export default function Navbar() {
             </a>
           ))}
           <a href="#contacto" className="btn btn--accent btn--sm" onClick={() => setOpen(false)}>
-            Agendar visita
+            Reservar
           </a>
         </nav>
 

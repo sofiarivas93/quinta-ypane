@@ -16,7 +16,7 @@ export default function Hero() {
         </p>
         <div className="hero__actions">
           <a href="#contacto" className="btn btn--accent">
-            Agendar una visita <ArrowRight size={18} />
+            Consultar disponibilidad <ArrowRight size={18} />
           </a>
           <a href="#espacios" className="btn btn--ghost">
             Ver los espacios

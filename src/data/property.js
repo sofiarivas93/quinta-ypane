@@ -18,27 +18,27 @@ export const site = {
 }
 
 export const hero = {
-  eyebrow: 'En venta · Alquiler para eventos',
+  eyebrow: 'Alquiler para eventos y estadías',
   title: 'Naturaleza, descanso y eventos en un solo lugar',
   subtitle:
-    'Una propiedad única sobre 11 lotes contiguos, con arroyo, laguna, piscina, quinchos, salón de eventos y actividad ecuestre.',
+    'Un espacio único con arroyo, laguna, piscina, quinchos, salón de eventos y alojamiento, ideal para celebrar o desconectarse.',
   image: '/images/hero.jpg',
 }
 
 export const stats = [
-  { value: '11', label: 'lotes contiguos' },
-  { value: '8.800 m²', label: 'superficie estimada' },
+  { value: '8.800 m²', label: 'de naturaleza' },
+  { value: '~50', label: 'personas en el salón' },
   { value: '280 m²', label: 'quincho principal' },
-  { value: '2', label: 'pozos artesianos' },
+  { value: '2', label: 'casas para alojarse' },
 ]
 
 export const about = {
-  title: 'Un refugio verde listo para disfrutar o invertir',
+  title: 'Un refugio verde para tus eventos y escapadas',
   paragraphs: [
-    'El complejo se desarrolla sobre 11 lotes contiguos e integra instalaciones recreativas, viviendas, espacios para eventos, infraestructura de servicio y sectores de producción.',
-    'Un arroyo atraviesa la propiedad y una laguna se encuentra en la zona central, creando un entorno natural ideal para el descanso, la gastronomía y la vida al aire libre.',
+    'La quinta reúne piscina, quinchos, salón de eventos y alojamiento en un amplio predio rodeado de verde, listo para recibir a familias, amigos y empresas.',
+    'Un arroyo atraviesa el predio y una laguna se encuentra en la zona central, creando un entorno natural ideal para el descanso, la gastronomía y la vida al aire libre.',
   ],
-  tags: ['Arroyo', 'Laguna', 'Piscina', 'Quinchos', 'Salón de eventos', 'Caballeriza', 'Agua propia'],
+  tags: ['Arroyo', 'Laguna', 'Piscina', 'Quinchos', 'Salón de eventos', 'Alojamiento', 'Caballeriza'],
   images: ['/images/arroyo.jpg', '/images/piscina.jpg'],
 }
 
@@ -163,14 +163,14 @@ export const spaces = [
 
 export const features = [
   {
-    icon: 'droplets',
-    title: 'Agua propia',
-    text: 'Dos pozos artesianos y 15.000 litros de reserva en tanques.',
-  },
-  {
     icon: 'party',
     title: 'Listo para eventos',
-    text: 'Salón climatizado, quincho de 280 m² y quincho secundario.',
+    text: 'Salón climatizado, quincho de 280 m² y quincho secundario con parrilla.',
+  },
+  {
+    icon: 'droplets',
+    title: 'Piscina y naturaleza',
+    text: 'Piscina para adultos y niños, arroyo, laguna y amplios jardines.',
   },
   {
     icon: 'home',
@@ -179,40 +179,40 @@ export const features = [
   },
   {
     icon: 'leaf',
-    title: 'Vida rural',
-    text: 'Caballeriza para 6 equinos, gallinero y media hectárea de pasturas.',
+    title: 'Vida de campo',
+    text: 'Caballeriza, animales y espacios verdes para disfrutar al aire libre.',
   },
 ]
 
 export const offers = [
   {
-    id: 'venta',
-    badge: 'Venta',
-    title: 'Propiedad completa',
-    price: 'Consultar precio',
-    text: 'Ideal para desarrollar un emprendimiento turístico, recreativo o como residencia familiar de fin de semana.',
-    items: [
-      '11 lotes contiguos',
-      'Todas las construcciones e instalaciones',
-      'Infraestructura de agua propia',
-      'Documentación a verificar en la visita',
-    ],
-    cta: 'Consultar por la venta',
+    id: 'eventos',
+    badge: 'Eventos',
+    title: 'Celebraciones',
+    price: 'Consultar tarifas',
+    text: 'Cumpleaños, casamientos, bautismos, egresos y encuentros empresariales.',
+    items: ['Salón climatizado para ~50 personas', 'Quincho de 280 m² con parrilla', 'Baños separados', 'Jardines y vista al arroyo'],
+    cta: 'Consultar para un evento',
     highlight: true,
   },
   {
-    id: 'alquiler',
-    badge: 'Alquiler',
-    title: 'Eventos y estadías',
+    id: 'dia',
+    badge: 'Día de campo',
+    title: 'Pasá el día',
     price: 'Consultar tarifas',
-    text: 'Cumpleaños, casamientos, encuentros empresariales, fines de semana en familia o temporadas de verano.',
-    items: [
-      'Salón para ~50 personas',
-      'Quinchos con parrilla',
-      'Piscina y espacios verdes',
-      'Alojamiento disponible',
-    ],
+    text: 'Un día de piscina, asado y naturaleza con familia o amigos.',
+    items: ['Piscina para adultos y niños', 'Quinchos con parrilla', 'Baños y vestidores', 'Arroyo y laguna'],
     cta: 'Consultar disponibilidad',
+    highlight: false,
+  },
+  {
+    id: 'estadia',
+    badge: 'Estadías',
+    title: 'Fin de semana',
+    price: 'Consultar tarifas',
+    text: 'Escapadas de fin de semana o temporadas de verano con alojamiento incluido.',
+    items: ['Casa principal con hidromasaje y sauna', 'Casa de huéspedes', 'Uso de piscina y quinchos', 'Tranquilidad y seguridad'],
+    cta: 'Consultar una estadía',
     highlight: false,
   },
 ]
@@ -230,4 +230,4 @@ export const gallery = [
 ].filter((photo, i, all) => all.findIndex((p) => p.src === photo.src) === i)
 
 export const disclaimer =
-  'Presentación informativa. Las superficies, medidas, servicios, títulos y condiciones deberán verificarse antes de la operación. La superficie de 8.800 m² es una estimación (11 lotes de 20 × 40 m).'
+  'Información de referencia. Capacidades, servicios, disponibilidad y tarifas se confirman al momento de la reserva.'

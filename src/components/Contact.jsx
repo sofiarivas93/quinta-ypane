@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Send } from 'lucide-react'
 import { whatsappLink } from '../whatsapp.js'
 
-const interests = ['Comprar la propiedad', 'Alquilar para un evento', 'Alquilar por fin de semana', 'Agendar una visita']
+const interests = ['Alquilar para un evento', 'Pasar el día', 'Alquilar por fin de semana', 'Conocer la quinta']
 
 export default function Contact() {
   const [form, setForm] = useState({ name: '', interest: interests[0], date: '', message: '' })
@@ -13,7 +13,7 @@ export default function Contact() {
     const lines = [
       `Hola, soy ${form.name}.`,
       `Me interesa: ${form.interest}.`,
-      form.date && `Fecha tentativa: ${form.date}.`,
+      form.date && `Fecha: ${form.date}.`,
       form.message,
     ].filter(Boolean)
     window.open(whatsappLink(lines.join('\n')), '_blank', 'noopener')
@@ -24,10 +24,10 @@ export default function Contact() {
       <div className="container contact">
         <div className="contact__intro">
           <span className="eyebrow eyebrow--light">Contacto</span>
-          <h2>Coordiná tu visita</h2>
+          <h2>Reservá tu fecha</h2>
           <p>
-            Completá el formulario y te respondemos por WhatsApp con disponibilidad, precios y
-            todos los detalles de la propiedad.
+            Completá el formulario y te respondemos por WhatsApp con disponibilidad, tarifas y
+            todos los detalles de la quinta.
           </p>
         </div>
 
@@ -43,7 +43,7 @@ export default function Contact() {
             </select>
           </label>
           <label>
-            Fecha tentativa <span className="optional">(opcional)</span>
+            Fecha del evento o estadía <span className="optional">(opcional)</span>
             <input type="date" value={form.date} onChange={update('date')} />
           </label>
           <label className="full">

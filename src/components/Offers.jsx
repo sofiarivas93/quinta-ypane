@@ -4,12 +4,12 @@ import { whatsappLink } from '../whatsapp.js'
 
 export default function Offers() {
   return (
-    <section id="modalidades" className="section section--cream">
+    <section id="alquiler" className="section section--cream">
       <div className="container">
         <div className="section__head section__head--center">
-          <span className="eyebrow">Modalidades</span>
-          <h2>Comprala o disfrutala por un día</h2>
-          <p className="lead">Elegí la opción que mejor se adapte a vos.</p>
+          <span className="eyebrow">Alquiler</span>
+          <h2>Elegí cómo disfrutar la quinta</h2>
+          <p className="lead">Tarifas según fecha, cantidad de personas y duración. Escribinos y te pasamos un presupuesto.</p>
         </div>
 
         <div className="offers">
@@ -26,7 +26,7 @@ export default function Offers() {
               </ul>
               <a
                 className={`btn ${o.highlight ? 'btn--accent' : 'btn--outline'} btn--block`}
-                href={whatsappLink(`Hola, quisiera información sobre: ${o.badge} – ${o.title}.`)}
+                href={whatsappLink(`Hola, quisiera información sobre el alquiler: ${o.badge} – ${o.title}.`)}
                 target="_blank"
                 rel="noreferrer"
               >
