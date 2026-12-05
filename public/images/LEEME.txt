@@ -1,0 +1,18 @@
+Coloque aquí las fotografías con estos nombres (jpg recomendado, ~1600 px de ancho):
+
+hero.jpg               Vista principal (portada)
+piscina.jpg            Piscina, jardín y cantina
+banos.jpg              Baños y vestidores
+quincho-principal.jpg  Quincho principal
+quincho-secundario.jpg Quincho secundario
+salon.jpg              Salón para eventos
+casa-principal.jpg     Casa principal
+casa-huespedes.jpg     Casa de huéspedes
+arroyo.jpg             Arroyo
+laguna.jpg             Laguna
+caballeriza.jpg        Caballeriza y galpón
+produccion.jpg         Gallinero y pasturas
+agua.jpg               Pozos y tanques
+acceso.jpg             Entrada y caseta
+
+Para usar otros nombres o agregar fotos, edite src/data/property.js
