@@ -11,8 +11,7 @@ casa-huespedes.jpg     Casa de huéspedes
 arroyo.jpg             Arroyo
 laguna.jpg             Laguna
 caballeriza.jpg        Caballeriza y galpón
-produccion.jpg         Gallinero y pasturas
-agua.jpg               Pozos y tanques
-acceso.jpg             Entrada y caseta
+produccion.jpg         Granja y fauna (gallinero, animales, pasturas)
+acceso.jpg             Entrada y caseta de seguridad
 
 Para usar otros nombres o agregar fotos, edite src/data/property.js

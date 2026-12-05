@@ -136,28 +136,29 @@ export const spaces = [
   {
     id: 'produccion',
     category: 'rural',
-    title: 'Producción animal y forraje',
+    title: 'Granja y fauna',
     image: '/images/produccion.jpg',
     description:
-      'Gallinero con capacidad para 400 aves. Media hectárea de pasto y alfalfa, depósito, espacio para forraje y almacenamiento de alimento.',
-    specs: ['400 aves', '½ ha de pasturas'],
+      'Un rincón de campo con gallinero, caballos y media hectárea de pasto y alfalfa. Ideal para que chicos y grandes se acerquen a los animales y conecten con la naturaleza.',
+    specs: ['Animales de granja', 'Ideal para niños', 'Contacto con la naturaleza'],
   },
   {
     id: 'agua',
     category: 'servicios',
-    title: 'Infraestructura de agua',
-    image: '/images/agua.jpg',
+    title: 'Agua propia todo el año',
+    image: null, // sin foto: no aparece en la galería
     description:
-      'Dos pozos artesianos, uno de 70 m y otro de 120 m. Tanque elevado de 5.000 litros y tanque inferior de 10.000 litros.',
-    specs: ['2 pozos', '15.000 L de reserva'],
+      'La quinta se abastece con agua propia de pozo artesiano, con reserva en tanques. Piscina, baños y cocina funcionan con tranquilidad aun en los días de más calor.',
+    specs: ['Agua de pozo artesiano', 'Reserva propia'],
   },
   {
     id: 'acceso',
     category: 'servicios',
-    title: 'Acceso y seguridad',
+    title: 'Seguridad en el ingreso',
     image: '/images/acceso.jpg',
-    description: 'Caseta ubicada en la entrada del complejo, con baño para el personal de seguridad.',
-    specs: ['Caseta de guardia'],
+    description:
+      'Caseta de seguridad en la entrada del complejo, para que disfrutes tu evento o tu estadía con total tranquilidad.',
+    specs: ['Caseta de seguridad', 'Ingreso por la entrada principal'],
   },
 ]
 
@@ -225,7 +226,7 @@ const extraPhotos = [
 
 export const gallery = [
   { src: hero.image, alt: 'Vista general de la quinta' },
-  ...spaces.map((s) => ({ src: s.image, alt: s.title })),
+  ...spaces.filter((s) => s.image).map((s) => ({ src: s.image, alt: s.title })),
   ...extraPhotos,
 ].filter((photo, i, all) => all.findIndex((p) => p.src === photo.src) === i)
 
