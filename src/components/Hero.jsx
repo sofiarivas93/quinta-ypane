@@ -1,5 +1,6 @@
 import { ArrowRight, MapPin } from 'lucide-react'
 import { hero, site, stats } from '../data/property.js'
+import { whatsappLink } from '../whatsapp.js'
 
 export default function Hero() {
   return (
@@ -15,7 +16,7 @@ export default function Hero() {
           <MapPin size={18} /> {site.location}
         </p>
         <div className="hero__actions">
-          <a href="#contacto" className="btn btn--accent">
+          <a href={whatsappLink()} target="_blank" rel="noreferrer" className="btn btn--accent">
             Consultar disponibilidad <ArrowRight size={18} />
           </a>
           <a href="#espacios" className="btn btn--ghost">

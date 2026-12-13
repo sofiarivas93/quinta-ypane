@@ -21,7 +21,7 @@ export default function About() {
           <Photo src={about.images[0]} alt="Arroyo que atraviesa la propiedad" className="about__img about__img--main" />
           <Photo src={about.images[1]} alt="Piscina y jardín" className="about__img about__img--small" />
           <div className="about__badge">
-            <strong>Arroyo + laguna</strong>
+            <strong>Arroyo + piscina</strong>
             <span>dentro de la propiedad</span>
           </div>
         </div>

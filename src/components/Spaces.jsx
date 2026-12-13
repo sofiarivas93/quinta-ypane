@@ -17,7 +17,7 @@ export default function Spaces() {
             <h2>Espacios e instalaciones</h2>
           </div>
           <p className="lead">
-            Doce sectores pensados para recrearse, recibir invitados y vivir el campo.{' '}
+            Espacios pensados para recrearse, recibir invitados y vivir el campo.{' '}
             <a href="#galeria" className="link">Ver fotos en la galería →</a>
           </p>
         </div>
