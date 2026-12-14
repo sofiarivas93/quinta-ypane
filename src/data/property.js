@@ -8,12 +8,12 @@
 export const site = {
   name: 'Quinta Doña Paty',
   tagline: 'Complejo recreativo y turístico',
-  // TODO: confirmar ubicación exacta
   location: 'Ypané, Departamento Central, Paraguay',
-  mapQuery: 'Ypané, Paraguay',
+  // Coordenadas de la quinta en Google Maps (25°28'57.5"S 57°29'01.0"W)
+  mapQuery: '-25.482647,-57.483616',
   // Número en formato internacional, sin "+", espacios ni guiones. Ej: 595981123456
-  whatsapp: '595000000000', // TODO: reemplazar por el número oficial
-  phoneDisplay: '0000 000 000',
+  whatsapp: '595985617629',
+  phoneDisplay: '0985 617 629',
   email: 'patojesus2008@hotmail.com',
 }
 

@@ -39,7 +39,7 @@ export default function Location() {
         <div className="location__map">
           <iframe
             title="Mapa de ubicación"
-            src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&output=embed`}
+            src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapQuery)}&z=16&output=embed`}
             loading="lazy"
             referrerPolicy="no-referrer-when-downgrade"
           />
